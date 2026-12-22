@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=Transaction
+comment1.params=
+comment1.target=Transaction()
+comment10.params=dispensedDate
+comment10.target=void\ setDispensedDate(java.lang.String)
+comment11.params=
+comment11.target=java.lang.String\ toString()
+comment12.params=
+comment12.target=java.lang.String\ toFileString()
+comment2.params=patientID\ medCode\ dispensedQuantity\ dispensedDate
+comment2.target=Transaction(java.lang.String,\ java.lang.String,\ int,\ java.lang.String)
+comment3.params=
+comment3.target=java.lang.String\ getPatientID()
+comment4.params=
+comment4.target=java.lang.String\ getMedCode()
+comment5.params=
+comment5.target=int\ getDispensedQuantity()
+comment6.params=
+comment6.target=java.lang.String\ getDispensedDate()
+comment7.params=patientID
+comment7.target=void\ setPatientID(java.lang.String)
+comment8.params=medCode
+comment8.target=void\ setMedCode(java.lang.String)
+comment9.params=dispensedQuantity
+comment9.target=void\ setDispensedQuantity(int)
+numComments=13
