@@ -1,0 +1,20 @@
+M001,Paracetamol,Pain Relief,150,5
+M002,Ibuprofen,Pain Relief,100,6
+M003,Cetirizine,Antihistamine,80,7
+M004,Loratadine,Antihistamine,90,8
+M005,Amoxicillin,Antibiotic,60,9
+M006,Metformin,Diabetes,120,10
+M007,Amlodipine,Cardiovascular,75,11
+M008,Omeprazole,Gastric,110,13
+M009,Salbutamol,Respiratory,50,12
+M010,Gaviscon,Gastric,65,3
+M011,Vitamin C,Supplement,130,14
+M012,Ferrous Sulfate,Supplement,85,2
+M013,Aspirin,Cardiovascular,95,5
+M014,Losartan,Cardiovascular,70,7
+M015,Chlorpheniramine,Antihistamine,55,8
+M016,Diclofenac,Pain Relief,45,10
+M017,Hydrocortisone,Dermatology,40,11
+M018,Calcium Carbonate,Supplement,100,15
+M019,Metronidazole,Antibiotic,35,12
+M020,Ranitidine,Gastric,25,6
