@@ -1,8 +1,8 @@
 public class Medicine
 {
-    private String medCode;        // unique medicine code, e.g. M001
+    private String medCode;        // unique medicine code example: M001
     private String medName;        // medicine name
-    private String medCategory;    // category, e.g. Antibiotic
+    private String medCategory;    // category example: Antibiotic
     private int medQuantity;       // available quantity (boxes)
     private int medExpMonths;      // remaining months before the batch expires
 
@@ -39,7 +39,7 @@ public class Medicine
     public boolean reduceStock(int qty)
     {
         if (qty <= 0 || qty > medQuantity)
-            return false;
+        return false;
 
         medQuantity = medQuantity - qty;
         return true;
