@@ -2,6 +2,7 @@ import java.util.Scanner;
 import java.util.StringTokenizer;
 import java.io.*;
 import java.util.Date;
+import javax.swing.*;
 
 public class PharmacyApp
 {
@@ -11,11 +12,11 @@ public class PharmacyApp
         Stack<Transaction> dispenseStack = new Stack<Transaction>();
         Scanner input = new Scanner(System.in);
 
-        String[] staffInfo = staffLogin(input);
+        String[] staffInfo = staffLogin();
 
         if(staffInfo == null)
         {
-            System.out.println("Login failed. Access denied.");
+            JOptionPane.showMessageDialog(null, "Login failed. Access denied.", "Login Failed", JOptionPane.ERROR_MESSAGE);
             input.close();
             return;
         }
@@ -90,13 +91,8 @@ public class PharmacyApp
         while(choice != 0)
         {
             System.out.println("\n===== VIEW MENU =====");
-            System.out.println("1. Display All Medicines");
-            System.out.println("2. Search Medicine");
-            System.out.println("3. History");
-            System.out.println("4. Sort by Expiry");
-            System.out.println("5. Sort by Quantity");
-            System.out.println("0. Back");
-            System.out.print("Enter your choice: ");
+            System.out.println("1. Display All Medicines" + "\n2. Search Medicine" + "\n3. History" + "\n4. Sort by Expiry" + "\n5. Sort by Quantity" + 
+                                "\n6. Activity Record" + "\n0. Back" + "\nEnter your choice: ");
 
             try
             {
@@ -858,20 +854,30 @@ public class PharmacyApp
         return value;
     }
     
-    public static String[] staffLogin(Scanner input)
+    public static String[] staffLogin()
     {
         String staffID;
         String password;
 
-        System.out.println("\n========================================");
-        System.out.println("              STAFF LOGIN");
-        System.out.println("========================================");
+        staffID = JOptionPane.showInputDialog(null,"Enter Staff ID:","Staff Login",JOptionPane.QUESTION_MESSAGE);
 
-        System.out.print("Enter Staff ID: ");
-        staffID = input.nextLine().trim();
+        if(staffID == null)
+        {
+            return null;
+        }
 
-        System.out.print("Enter Password: ");
-        password = input.nextLine().trim();
+        staffID = staffID.trim();
+
+        JPasswordField passwordField = new JPasswordField();
+
+        int option = JOptionPane.showConfirmDialog(null, passwordField, "Enter Password:", JOptionPane.OK_CANCEL_OPTION, JOptionPane.QUESTION_MESSAGE);
+
+        if(option != JOptionPane.OK_OPTION)
+        {
+            return null;
+        }
+
+        password = new String(passwordField.getPassword());
 
         try
         {
@@ -895,20 +901,19 @@ public class PharmacyApp
                     {
                         in.close();
 
-                        return new String[]
-                        {
-                            fileID, staffName, staffRole
-                        };
+                        return new String[] 
+                        {fileID, staffName, staffRole};
                     }
                 }
             }
 
             in.close();
-            System.out.println("Invalid Staff ID or Password.");
+
+            JOptionPane.showMessageDialog(null, "Invalid Staff ID or Password.", "Login Failed", JOptionPane.ERROR_MESSAGE);
         }
         catch(IOException e)
         {
-            System.out.println("Unable to access Staff.txt.");
+            JOptionPane.showMessageDialog(null, "Unable to access Staff.txt.", "File Error", JOptionPane.ERROR_MESSAGE);
         }
 
         return null;

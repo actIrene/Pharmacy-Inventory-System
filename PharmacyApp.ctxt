@@ -1,5 +1,5 @@
 #BlueJ class context
-#Sat Jan 02 02:23:29 MYT 2027
+#Sat Jan 02 22:05:33 MYT 2027
 comment0.target=PharmacyApp
 comment1.params=args
 comment1.target=void main(java.lang.String[])
@@ -39,8 +39,7 @@ comment25.params=input prompt
 comment25.target=int readInteger(java.util.Scanner, java.lang.String)
 comment26.params=input prompt
 comment26.target=int readNonNegativeInteger(java.util.Scanner, java.lang.String)
-comment27.params=input
-comment27.target=java.lang.String[] staffLogin(java.util.Scanner)
+comment27.target=java.lang.String[] staffLogin()
 comment28.params=staffID staffName action medCode quantity
 comment28.target=void recordActivity(java.lang.String, java.lang.String, java.lang.String, java.lang.String, int)
 comment29.target=void displayActivityHistory()
